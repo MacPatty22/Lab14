@@ -1,0 +1,9 @@
+Server
+Client
+*.o
+*.out
+*.exe
+accounts.txt
+transactions.log
+*.pdf
+.vscode/
